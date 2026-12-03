@@ -1,0 +1,15 @@
+[
+    {
+        "name": "Andie",
+        "age": 40,
+        "address": {
+            "street": "Fakestreet",
+            "number": 123,
+            "city": "Antwerpen"
+        }
+    },
+    {
+        "name": "Nathan",
+        "age": 22
+    }
+]
